@@ -11,11 +11,10 @@ yarn-error.log*
 *.tsbuildinfo
 
 # Environment variables (keep template, never commit secrets)
-.env
-.env.*
 !.env.example
 
 # OS & Logs
 .DS_Store
 Thumbs.db
 *.log
+config.bat
